@@ -35,7 +35,7 @@
 
 | Area | Tools |
 |---|---|
-| **AI & agents** | <img src="https://cdn.simpleicons.org/langgraph" width="16" height="16" alt="" /> LangGraph &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/langchain" width="16" height="16" alt="" /> LangChain &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/ffffff" width="16" height="16" alt="" /> Model Context Protocol (MCP) &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/huggingface" width="16" height="16" alt="" /> Hugging Face &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/ollama/000000/ffffff" width="16" height="16" alt="" /> Ollama &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/langchain" width="16" height="16" alt="" /> LangSmith |
+| **AI & agents** | <img src="https://cdn.simpleicons.org/langgraph/1C3C3C/ffffff" width="16" height="16" alt="" /> LangGraph &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/langchain/1C3C3C/ffffff" width="16" height="16" alt="" /> LangChain &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/ffffff" width="16" height="16" alt="" /> Model Context Protocol (MCP) &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/huggingface" width="16" height="16" alt="" /> Hugging Face &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/ollama/000000/ffffff" width="16" height="16" alt="" /> Ollama &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/langchain/1C3C3C/ffffff" width="16" height="16" alt="" /> LangSmith |
 | **Integration & messaging** | <img src="https://cdn.simpleicons.org/apache" width="16" height="16" alt="" /> Apache Camel &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/apachekafka/000000/ffffff" width="16" height="16" alt="" /> Apache Kafka &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/rabbitmq" width="16" height="16" alt="" /> RabbitMQ &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/openapiinitiative" width="16" height="16" alt="" /> REST APIs &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/graphql" width="16" height="16" alt="" /> GraphQL |
 | **Languages** | <img src="https://cdn.simpleicons.org/python" width="16" height="16" alt="" /> Python &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/typescript" width="16" height="16" alt="" /> TypeScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/javascript" width="16" height="16" alt="" /> JavaScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/openjdk/000000/ffffff" width="16" height="16" alt="" /> Java |
 | **Backend** | <img src="https://cdn.simpleicons.org/fastapi" width="16" height="16" alt="" /> FastAPI &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/nodedotjs" width="16" height="16" alt="" /> Node.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/nestjs" width="16" height="16" alt="" /> NestJS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/express/000000/ffffff" width="16" height="16" alt="" /> Express |
@@ -43,6 +43,16 @@
 | **Data** | <img src="https://cdn.simpleicons.org/postgresql" width="16" height="16" alt="" /> PostgreSQL &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/supabase" width="16" height="16" alt="" /> Supabase &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/mongodb" width="16" height="16" alt="" /> MongoDB &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/redis" width="16" height="16" alt="" /> Redis |
 | **Infra** | <img src="https://cdn.simpleicons.org/docker" width="16" height="16" alt="" /> Docker &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/kubernetes" width="16" height="16" alt="" /> Kubernetes &nbsp;·&nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" width="16" height="16" alt="" /> AWS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/githubactions" width="16" height="16" alt="" /> GitHub Actions |
 
+---|---|
+| **AI & agents** | LangGraph · LangChain · Model Context Protocol (MCP) · Hugging Face · Ollama · LangSmith |
+| **Integration & messaging** | Apache Camel · Apache Kafka · RabbitMQ · REST APIs · GraphQL |
+| **Languages** | Python · TypeScript · JavaScript · Java |
+| **Backend** | FastAPI · Node.js · NestJS · Express |
+| **Frontend** | React · Redux · Tailwind CSS · Vite |
+| **Data** | PostgreSQL · Supabase · MongoDB · Redis |
+| **Infra** | Docker · Kubernetes · AWS · GitHub Actions |
+
+---
 
 <p align="center">
   Working on something in agentic AI, or just want to talk tech? Reach me at <a href="mailto:subhajitbaidya43@gmail.com">subhajitbaidya43@gmail.com</a>.
