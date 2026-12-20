@@ -43,16 +43,6 @@
 | **Data** | <img src="https://cdn.simpleicons.org/postgresql" width="16" height="16" alt="" /> PostgreSQL &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/supabase" width="16" height="16" alt="" /> Supabase &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/mongodb" width="16" height="16" alt="" /> MongoDB &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/redis" width="16" height="16" alt="" /> Redis |
 | **Infra** | <img src="https://cdn.simpleicons.org/docker" width="16" height="16" alt="" /> Docker &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/kubernetes" width="16" height="16" alt="" /> Kubernetes &nbsp;·&nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" width="16" height="16" alt="" /> AWS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/githubactions" width="16" height="16" alt="" /> GitHub Actions |
 
----|---|
-| **AI & agents** | LangGraph · LangChain · Model Context Protocol (MCP) · Hugging Face · Ollama · LangSmith |
-| **Integration & messaging** | Apache Camel · Apache Kafka · RabbitMQ · REST APIs · GraphQL |
-| **Languages** | Python · TypeScript · JavaScript · Java |
-| **Backend** | FastAPI · Node.js · NestJS · Express |
-| **Frontend** | React · Redux · Tailwind CSS · Vite |
-| **Data** | PostgreSQL · Supabase · MongoDB · Redis |
-| **Infra** | Docker · Kubernetes · AWS · GitHub Actions |
-
----
 
 <p align="center">
   Working on something in agentic AI, or just want to talk tech? Reach me at <a href="mailto:subhajitbaidya43@gmail.com">subhajitbaidya43@gmail.com</a>.
